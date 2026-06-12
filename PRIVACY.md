@@ -38,4 +38,5 @@ date.
 
 ## Contact
 
-Questions: akkestur@gmail.com
+Questions or concerns: please open an issue at
+https://github.com/akestur/wikiwalk/issues
