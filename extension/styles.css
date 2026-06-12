@@ -1,0 +1,107 @@
+.wt-box {
+  border: 1px solid #c8ccd1;
+  border-left: 4px solid #36c;
+  background: #f8f9fb;
+  border-radius: 4px;
+  padding: 10px 14px 12px;
+  margin: 0 0 16px 0;
+  font-family: sans-serif;
+  font-size: 0.875em;
+  line-height: 1.5;
+  max-width: 100%;
+}
+.wt-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.wt-head .wt-title {
+  font-weight: 700;
+  color: #202122;
+  font-size: 1em;
+}
+.wt-info {
+  cursor: help;
+  color: #72777d;
+  border: 1px solid #a2a9b1;
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  line-height: 13px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  user-select: none;
+}
+.wt-collapse {
+  margin-left: auto;
+  cursor: pointer;
+  color: #72777d;
+  font-size: 12px;
+  user-select: none;
+  background: none;
+  border: none;
+  padding: 0 4px;
+}
+.wt-trail {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 3px 0;
+}
+.wt-rank {
+  color: #72777d;
+  font-variant-numeric: tabular-nums;
+  min-width: 14px;
+  text-align: right;
+  font-size: 0.9em;
+}
+.wt-route {
+  flex: 1;
+}
+.wt-node {
+  color: #3366cc;
+  text-decoration: none;
+  white-space: normal;
+}
+.wt-node:hover { text-decoration: underline; }
+.wt-origin {
+  color: #54595d;
+  font-weight: 600;
+}
+.wt-arrow {
+  color: #a2a9b1;
+  margin: 0 3px;
+  font-size: 0.9em;
+}
+.wt-weight {
+  color: #54595d;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  font-size: 0.85em;
+}
+.wt-gem {
+  color: #d98500;
+  margin-left: 4px;
+  font-size: 0.8em;
+  cursor: help;
+}
+.wt-foot {
+  margin-top: 8px;
+  color: #72777d;
+  font-size: 0.8em;
+}
+.wt-empty {
+  color: #72777d;
+  font-style: italic;
+}
+.wt-hidden { display: none; }
+
+/* dark mode (Wikipedia night theme) */
+html.skin-theme-clientpref-night .wt-box,
+html.skin-theme-clientpref-os .wt-box {
+  background: #27292d;
+  border-color: #444;
+}
+html.skin-theme-clientpref-night .wt-head .wt-title { color: #eaecf0; }

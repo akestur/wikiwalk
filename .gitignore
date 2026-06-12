@@ -1,0 +1,10 @@
+# build artifacts (the extension is built from extension/)
+*.zip
+
+# OS cruft
+.DS_Store
+
+# local pipeline intermediates (not needed in the repo)
+pipeline/links.tsv
+pipeline/*.pkl
+pipeline/keep.tsv
